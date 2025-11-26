@@ -125,6 +125,7 @@
     <child link="front_left_lower_leg"/>
     <limit effort="1000" lower="-2.7929" upper="-0.254801" velocity="1000.00"/>
   </joint>
+  <frame link="front_left_lower_leg" name="front_left_foot_center" xyz="0 0 -0.3365"/>
   <link name="front_right_hip">
     <visual>
       <geometry>
@@ -198,6 +199,7 @@
     <child link="front_right_lower_leg"/>
     <limit effort="1000" lower="-2.7929" upper="-0.247563" velocity="1000.00"/>
   </joint>
+  <frame link="front_right_lower_leg" name="front_right_foot_center" xyz="0 0 -0.3365"/>
   <link name="rear_left_hip">
     <visual>
       <geometry>
@@ -271,6 +273,7 @@
     <child link="rear_left_lower_leg"/>
     <limit effort="1000" lower="-2.7929" upper="-0.267153" velocity="1000.00"/>
   </joint>
+  <frame link="rear_left_lower_leg" name="rear_left_foot_center" xyz="0 0 -0.3365"/>
   <link name="rear_right_hip">
     <visual>
       <geometry>
@@ -344,6 +347,7 @@
     <child link="rear_right_lower_leg"/>
     <limit effort="1000" lower="-2.7929" upper="-0.257725" velocity="1000.00"/>
   </joint>
+  <frame link="rear_right_lower_leg" name="rear_right_foot_center" xyz="0 0 -0.3365"/>
   <drake:collision_filter_group name="group_front_right_upper_leg">
     <drake:member link="body"/>
     <drake:member link="front_right_upper_leg"/>

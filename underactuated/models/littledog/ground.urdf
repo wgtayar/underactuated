@@ -19,11 +19,18 @@
       <geometry>
         <box size="100 100 10"/>
       </geometry>
+      <surface>
+        <friction>
+          <ode>
+            <mu>0.5</mu>  <!-- Coefficient of friction -->
+            <mu2>0.5</mu2> <!-- Optional anisotropic friction coefficient -->
+          </ode>
+        </friction>
+      </surface>
     </collision>
   </link>
   <joint name="weld" type="fixed">
     <parent link="world" />
     <child link="ground" />
   </joint>
-  
 </robot>
